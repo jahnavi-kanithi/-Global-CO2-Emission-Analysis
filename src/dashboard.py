@@ -310,35 +310,7 @@ axes[2].grid(True)
 plt.tight_layout()
 st.pyplot(fig_ghg)
 
-# --------------------------------------------------
-# MODEL EVALUATION
-# --------------------------------------------------
 
-st.subheader("Model Evaluation")
-
-evaluation_data = pd.DataFrame({
-    "Model": [
-        "Linear Regression",
-        "Polynomial Degree 2",
-        "Polynomial Degree 3"
-    ],
-    "MAE": [
-        results["linear_mae"],
-        results["poly2_mae"],
-        results["poly3_mae"]
-    ],
-    "R2 Score": [
-        results["linear_r2"],
-        results["poly2_r2"],
-        results["poly3_r2"]
-    ]
-})
-
-st.dataframe(
-    evaluation_data.round(4),
-    use_container_width=True,
-    hide_index=True
-)
 
 # Selected model
 st.subheader("Selected Model")
@@ -346,25 +318,6 @@ st.subheader("Selected Model")
 st.success(
     f"Best model for {selected_country}: {best_model_name}"
 )
-
-st.write("Testing R2 Score:", round(best_r2, 4))
-
-if best_r2 < 0:
-
-    st.warning(
-        "All tested models have negative R2 scores. "
-        "The selected model is the least poor among the three, "
-        "but its testing performance is weak. "
-        "Future projections should be interpreted cautiously."
-    )
-
-else:
-
-    st.info(
-        "The selected model has a positive testing R2 score. "
-        "However, historical testing performance does not guarantee "
-        "future prediction accuracy."
-    )
 
 # --------------------------------------------------
 # FUTURE PREDICTIONS
