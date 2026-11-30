@@ -4,7 +4,7 @@
 
 **Name:** K Jahnavi  
 **Roll Number:** 21  
-**ID NO : ** S230308
+ID NO : S230308
 **Department:** B.Tech Artificial Intelligence and Machine Learning
 
 ## 🔗 Live Dashboard
@@ -76,7 +76,7 @@ The dataset contains country-wise and year-wise information related to CO₂ emi
 - Git
 - GitHub
 
-## 7. Project Structure
+   ## 7. Project Structure
 
     Global-CO2-Emission-Analysis/
     │
@@ -95,7 +95,11 @@ The dataset contains country-wise and year-wise information related to CO₂ emi
     │   └── regression_model.py
     │
     ├── images/
-    │   └── Dashboard and visualization screenshots
+    │   └── Visualization screenshots
+    │
+    ├── docs/
+    │   ├── Project Documentation
+    │   └── Project Presentation (PPT)
     │
     ├── requirements.txt
     └── README.md
