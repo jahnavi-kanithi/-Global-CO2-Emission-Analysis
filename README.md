@@ -76,33 +76,36 @@ The dataset contains country-wise and year-wise information related to CO₂ emi
 - Git
 - GitHub
 
-   ## 7. Project Structure
+   
+## 7. Project Structure
 
-    Global-CO2-Emission-Analysis/
-    │
-    ├── data/
-    │   ├── owid_co2.csv
-    │   └── cleaned_co2.csv
-    │
-    ├── notebooks/
-    │   ├── Data Cleaning
-    │   ├── EDA Analysis
-    │   ├── Feature Engineering
-    │   └── Regression Analysis
-    │
-    ├── src/
-    │   ├── dashboard.py
-    │   └── regression_model.py
-    │
-    ├── images/
-    │   └── Visualization screenshots
-    │
-    ├── docs/
-    │   ├── Project Documentation
-    │   └── Project Presentation (PPT)
-    │
-    ├── requirements.txt
-    └── README.md
+```text
+Global-CO2-Emission-Analysis/
+│
+├── data/
+│   ├── owid_co2.csv
+│   └── cleaned_co2.csv
+│
+├── notebooks/
+│   ├── Data Cleaning
+│   ├── EDA Analysis
+│   ├── Feature Engineering
+│   └── Regression Analysis
+│
+├── src/
+│   ├── dashboard.py
+│   └── regression_model.py
+│
+├── images/
+│   └── Visualization screenshots
+│
+├── docs/
+│   ├── Project Documentation
+│   └── Project Presentation (PPT)
+│
+├── requirements.txt
+└── README.md
+```
 
 ## 8. Exploratory Data Analysis (EDA)
 
